@@ -1,0 +1,14 @@
+#include <iostream>
+#include <string>
+
+int main() 
+{
+    std::string number;
+    
+    std::cout << "Введите число:\n" << std::endl;
+    std::cin >> number;
+    
+    std::cout << "Вы ввели:\n" << number << std::endl;
+    
+    return 0;
+}
