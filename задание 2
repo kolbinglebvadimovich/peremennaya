@@ -1,0 +1,16 @@
+#include <iostream>
+#include <string>
+
+int main() 
+{
+    std::string line;
+
+    std::cout << "Введите слово или фразу:\n" << std::endl;
+    std::getline(std::cin, line);
+
+    std::cout << "Вы ввели:\n" << line << std::endl;
+
+    return 0;
+}
+
+
